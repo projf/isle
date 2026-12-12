@@ -7,8 +7,8 @@
 
 module dev_display #(
     parameter BPC=5,              // bits per colour channel
-    parameter BMAP_HRES=16'h640,  // hires bitmap width (pixels)
-    parameter BMAP_VRES=16'h352,  // hires bitmap height (pixels)
+    parameter BMAP_HRES=16'd640,  // hires bitmap width (pixels)
+    parameter BMAP_VRES=16'd352,  // hires bitmap height (pixels)
     parameter BYTE_CNT=4,         // bytes in word
     parameter CANV_SHIFTW=3,      // max shift is 5 bits (2^5 = 32 bits)
     parameter CIDX_ADDRW=8,       // colour index address width (bits)
