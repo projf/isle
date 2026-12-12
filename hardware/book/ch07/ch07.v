@@ -51,8 +51,8 @@ module ch07 #(
     localparam VRAM_LAT   =  2;  // vram display read latency (cycles, min=1)
 
     // bitmap
-    localparam BMAP_HRES = 16'h640;  // hires bitmap width (pixels)
-    localparam BMAP_VRES = 16'h352;  // hires bitmap height (pixels)
+    localparam BMAP_HRES = 16'd640;  // hires bitmap width (pixels)
+    localparam BMAP_VRES = 16'd352;  // hires bitmap height (pixels)
 
     // Earthrise
     localparam ER_ADDRW = 10;  // 2^10 = 1024 x 32-bit = 4 KiB (word addressed)
